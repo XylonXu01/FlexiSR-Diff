@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="FlexiSR-Diff Hero Banner" width="100%" />
+<img src="assets/teaser.png" alt="FlexiSR-Diff Teaser" width="100%" />
 
 # FlexiSR-Diff: Flexible Diffusion for Multi-Modal Medical Image Fusion & Super-Resolution
 
@@ -223,7 +223,7 @@ Using the **same unified model** without dedicated tri-modal branches, **FlexiSR
 
 ```text
 FlexiSR-Diff/
-├── assets/                   # Hero banner and paper visual assets
+├── assets/                   # Teaser and paper visual assets
 ├── examples/                 # Bundled 2-modal & 3-modal sample slices (ready to run)
 ├── weights/                  # Released paired checkpoints (prior_final.pt, lcr_final.pt)
 ├── flexisr/
