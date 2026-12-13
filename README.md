@@ -85,6 +85,13 @@ pip install -r requirements.txt
 
 ### 2. Instant Inference (Single Case)
 
+The [examples](examples/) include four cases at three scales, yielding 12 inference inputs and 40 PNG files including the high-resolution (HR) source images.
+
+| Cases | ×2 | ×4 | ×8 | HR |
+|---|---|---|---|---|
+| Two modalities (CT–MRI, PET–MRI) | [×2](examples/2-Modal/x2/) | [×4](examples/2-Modal/x4/) | [×8](examples/2-Modal/x8/) | [HR](examples/HR/2-Modal/) |
+| Three modalities (T1–T2–PET, T2–Gad–SPECT) | [×2](examples/3-Modal/x2/) | [×4](examples/3-Modal/x4/) | [×8](examples/3-Modal/x8/) | [HR](examples/HR/3-Modal/) |
+
 Pass 2 or 3 spatially aligned input images in `mod1 mod2 [mod3]` order. For functional modalities (PET/SPECT), place the colored functional image in the **2nd slot (`mod2`)** and add `--color` to restore chroma onto the fused luminance. You can copy-paste and run any of these directly on the bundled `examples/`:
 
 ```bash
@@ -129,7 +136,7 @@ python batch_infer.py --data Dataset --output outputs/pred --gpus 0 1 --workers-
 <details>
 <summary><b>📂 Dataset Preparation &amp; Expected Directory Structure</b></summary>
 
-Experiments in the paper use registered multimodal slices from the [Harvard Whole Brain Atlas](http://www.med.harvard.edu/AANLIB/home.html) (two-modal MRI/CT, MRI/PET, MRI/SPECT; tri-modal MR-T2/MR-Gad/PET, CT/MR-T2/SPECT, MR-T1/MR-T2/PET, MR-T2/MR-Gad/SPECT, MR-T1/MR-T2/SPECT). A ready-to-use 6-case mini-dataset in this exact layout is bundled in [`examples/`](examples/).
+Experiments in the paper use registered multimodal slices from the [Harvard Whole Brain Atlas](http://www.med.harvard.edu/AANLIB/home.html) (two-modal MRI/CT, MRI/PET, MRI/SPECT; tri-modal MR-T2/MR-Gad/PET, CT/MR-T2/SPECT, MR-T1/MR-T2/PET, MR-T2/MR-Gad/SPECT, MR-T1/MR-T2/SPECT).
 
 Arrange your full dataset under `Dataset/` (or pass a custom path to `train.sh` / `batch_infer.py`) with identical `.png` filenames across modalities in each group:
 
