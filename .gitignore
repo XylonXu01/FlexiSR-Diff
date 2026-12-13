@@ -1,0 +1,42 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.ipynb_checkpoints/
+
+# Local datasets, images, training records and predictions
+/Dataset/
+/data/
+/input/
+/output/
+/outputs/
+/runs/
+/checkpoints/
+*.png
+*.jpg
+*.jpeg
+!/assets/
+!/assets/*.png
+!/examples/
+!/examples/**/*.png
+*.tif
+*.tiff
+*.dcm
+*.nii
+*.nii.gz
+*.log
+*.jsonl
+*.zip
+*.tmp
+
+# Only distribute this matching pair of trained weights
+/weights/*
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+!/weights/prior_final.pt
+!/weights/lcr_final.pt
